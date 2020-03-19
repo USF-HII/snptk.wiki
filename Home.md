@@ -143,3 +143,30 @@ Command being timed: "python3 /home/j/jmoreno8/dev/usf-hii/snptk/tmp/t2.py /home
         Page size (bytes): 4096
         Exit status: 0
 ```
+
+#### Parsing Rsmerge bz2 file original 
+
+```
+  Command being timed: "bin/snptk-parse-rsmerge-json.py --input_file tmp/data/rsmerge-json-03-11-2020/refsnp-merged.json.bz2 --outfile tmp/data/Rsmerge"                                                                                                                
+        User time (seconds): 1345.16                               
+        System time (seconds): 0.42                                
+        Percent of CPU this job got: 99%                           
+        Elapsed (wall clock) time (h:mm:ss or m:ss): 22:25.87      
+        Average shared text size (kbytes): 0                       
+        Average unshared data size (kbytes): 0                     
+        Average stack size (kbytes): 0                             
+        Average total size (kbytes): 0                             
+        Maximum resident set size (kbytes): 25380                  
+        Average resident set size (kbytes): 0                      
+        Major (requiring I/O) page faults: 0                       
+        Minor (reclaiming a frame) page faults: 98943              
+        Voluntary context switches: 67                             
+        Involuntary context switches: 3851                         
+        Swaps: 0                                                   
+        File system inputs: 0                                      
+        File system outputs: 0                                     
+        Socket messages sent: 0                                    
+        Socket messages received: 0                                
+        Signals delivered: 0                                       
+        Page size (bytes): 4096                                    
+        Exit status: 0                 ```
