@@ -121,7 +121,9 @@ rs8384  rs8384
 rs198845        rs198845                                                                                                                                                                                          
 rs198820        rs198820                                                                                                                                                                                                                                            
             
-******************************************                                                                                                                                                                        
+This issue was fixed by https://github.com/USF-HII/snptk/blob/dev-morenoj/snptk/app.py#L89-L93
+
+*****************************************                                                                                                                                                                        
 
 ## update-snpid-and-position (ncbi offset=1)                                                                                                                                                                         
    
