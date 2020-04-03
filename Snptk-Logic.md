@@ -226,3 +226,26 @@ wc -l tmp/snptk-update-snpid-and-position/*
    177 tmp/snptk-update-snpid-and-position/updated_snps.txt                                                                                                                                                       
   6202 total                                  
 ```
+
+Getting weird coordinate updates such as 
+
+rs12191629      2619
+
+This is due to GRCh37 having 2 of the same rs #'s inside of the VCF 
+```
+$ zgrep -w 12191629 tmp/work/dbsnp-GRCh37.gz.d/*                                              
+tmp/work/dbsnp-GRCh37.gz.d/09:1227718696 5 12191629 -                                         
+tmp/work/dbsnp-GRCh37.gz.d/11:1480465279 6 12191629 0                                         
+tmp/work/dbsnp-GRCh37.gz.d/11:12191629 6 26588461 -                                           
+tmp/work/dbsnp-GRCh37.gz.d/14:889673307 8 12191629 -                                          
+tmp/work/dbsnp-GRCh37.gz.d/31:12191629 6 2619 -     
+```
+
+Inside of the original GRCh37 before mappings to chromosomes:
+```
+$ zgrep -w rs12191629 tmp/data/dbsnp-GRCh37.gz                                                                                                                                               
+rs12191629 NC_000006.11 26588461               
+rs12191629 NW_004070866.1 2619  
+```
+
+The way bin/snptk-map-grch37-chromosomes.py is set up, I assumed only one copy of rs #'s are present in dbsnp GRCh37. Might need to not include copies. 
