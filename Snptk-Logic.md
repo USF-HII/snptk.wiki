@@ -251,3 +251,60 @@ rs12191629 NW_004070866.1 2619
 ```
 
 The way bin/snptk-map-grch37-chromosomes.py is set up, I assumed only one copy of rs #'s are present in dbsnp GRCh37. Might need to not include copies. 
+
+******************************************                                                                                                                                                                        
+
+After not including duplicate rs #'s in GRCh37 dbsnp we get the following results: 
+
+```
+head tmp/snptk-update-snpid-and-position/*
+==> tmp/snptk-update-snpid-and-position/chr_update.txt <==
+
+==> tmp/snptk-update-snpid-and-position/coord_update.txt <==
+rs3051146       28627533
+rs5875188       29248564
+rs16718 29335111
+rs3029487       29383615
+rs1233420       29503323
+rs3215532       29522118
+rs1233389       29552483
+rs362521        29556759
+rs5875197       29574595
+rs2267635       29592431
+
+==> tmp/snptk-update-snpid-and-position/deleted_snps.txt <==
+rs7761697
+6p0316
+SNP_A_30018337
+AA_A_-15_30018338
+AA_A_-11_30018350
+SNP_A_30018350
+SNP_A_30018357
+SNP_A_30018381
+SNP_A_30018398
+SNP_A_30018408
+
+==> tmp/snptk-update-snpid-and-position/updated_snps.txt <==
+rs12182289      rs9461239
+rs7452534       rs4476815
+rs7382357       rs4712980
+rs1051478       rs9104
+rs7766761       rs2451746
+rs12527326      rs2498395
+rs1234164       rs1102558
+rs1234159       rs1102563
+rs1234158       rs1102564
+rs1234157       rs1102565
+
+
+(base) jmoreno8@svc-3024-5-10.rc.usf.edu:~/dev/usf-hii/snptk (dev-morenoj * u=)
+$ !wc -l
+wc -l tmp/snptk-update-snpid-and-position/* -l
+    0 tmp/snptk-update-snpid-and-position/chr_update.txt
+  207 tmp/snptk-update-snpid-and-position/coord_update.txt
+ 2070 tmp/snptk-update-snpid-and-position/deleted_snps.txt
+  177 tmp/snptk-update-snpid-and-position/updated_snps.txt
+ 2454 total
+
+
+``` 
