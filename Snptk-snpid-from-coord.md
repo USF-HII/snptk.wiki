@@ -122,3 +122,14 @@ rs198845        rs198845
 rs198820        rs198820                                                                                                                                                                                                                                            
             
 This issue was fixed by https://github.com/USF-HII/snptk/blob/dev-morenoj/snptk/app.py#L89-L93
+
+******************************************                                                                                                                                                                        
+
+The issue with trying to fix this module is the the discrepancy between dbsnp JSON and the online NCBI dbsnp. We have concluded that NCBI JSON files use the lower coordinate bound of snps while online reports a range for example: 
+```
+JSON dbsnp:                                                                                                                                                                                                            
+tmp/work/dbsnp-GRCh37.gz.d/11:5875188 6 29248564 0
+
+Online dbsnp: 
+NC_000006.11:g.29248564_29248565insT
+```
