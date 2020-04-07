@@ -137,9 +137,9 @@ Online dbsnp:
 NC_000006.11:g.29248564_29248565insT
 ```
 
-******************************************                                                                                                                                                                        
-
 Therefore going with the lower bound reported in NCBI JSON files is what I believe we should go with. 
+
+******************************************                                                                                                                                                                        
 
 There is also issues as we see that rs5875188 is included in deleted_snps.txt even though this is a valid snp but the coordinate is off by 1. To deal with this, I have included an argument `--keep-ambig-rsids` that will not delete rs #'s that start with `rs`. There is not much we can do for snps that do not match to chr:position since these snps do not have a way to be identified for example snp `SNP_A_30018447` inside of HM_CEU_REF.bim. 
 
