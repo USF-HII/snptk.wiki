@@ -148,3 +148,7 @@ Therefore going with the lower bound reported in NCBI JSON files is what I belie
 There is also issues as we see that rs5875188 is included in deleted_snps.txt even though this is a valid snp but the coordinate is off by 1. To deal with this, I have included an argument `--keep-unmapped-rsids` that will not delete rs #'s that start with `rs`. There is not much we can do for snps that do not match to chr:position since these snps do not have a way to be identified for example snp `SNP_A_30018447` inside of HM_CEU_REF.bim. 
 
 If the argument `--keep-unmapped-rsids` is given, the idea is that those rs #'s will be updated to their correct position using update-snpid-and-position module. 
+
+******************************************                                                                                                                                                                        
+
+Do nothing with snps that start with `rs` only update ambiguous snps such as SNP_HLA_5, exome1234, etc. Add feature to `keep-all-rsids`. This will insure that no snps are updated incorrectly because of multiple base pairs by position. Make an issue of this!
