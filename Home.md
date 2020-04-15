@@ -28,6 +28,48 @@
 
 ## Notes
 
+- Adding option map-using-rs-id: --keep-non-matching ??
+
+1. Conversion of GRCh37 VCF to flat file
+- generate duplicate PAR region snps file with mutiple entries   (File A)
+- if there are dup;icates should all be written to flat file?
+  duplicate w/ 2
+   --> flat file
+   --> logged
+
+2. Log when snps cannot be updated due to multiple entries inside of dbsnp
+- This implies that we will need to generate an addition file lalong side of dbSNP which will ONLY be for GRCH37 runs? (file A)
+
+Check GRCh38 for multiple entries. Inside of GRCh38 only one rs# and position is reported
+
+Bim:
+rs123 (inside of duplicated log file A)
+
+dbsnp:
+  - no rs123
+
+map-using-rs-id
+  drop
+
+  if snp in dbsnp
+  if else snp in file A (--include-file=<filename>) # log: keeping snp due to presence in include file "<file>"
+
+  else drop
+
+map-using-rs-coord --skip-rs-id
+  rs123
+
+--assembly grch37/38
+
+
+
+
+
+
+
+---
+
+
 - Mapping Subcommands
   - map-using-coord
   - map-using-rs-id
