@@ -10,7 +10,7 @@
   - Add functionality to print command before running (e.g. "run> plink --bfile foo....")
   - Add `--dry-run` to not execute command
   - The two above will probably use a command function and take dry-run as a kwarg
-- [ ] (LM) Update remove-duplicates
+- [X] (LM) Update remove-duplicates
   - Add option to provide plink command (`--plink-path`)
   - Add option to provide bcftools command (`--bcftools-path`)
   - Add functionality to print command before running (e.g. "run> plink --bfile foo....")
