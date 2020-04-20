@@ -2,10 +2,10 @@
 
 ## Todo
 
-- [ ] Finish <https://github.com/USF-HII/snptk/issues/11> (Finish NCBI dbSNP GRCh37 VCF has multiple entries)
+- [X] Finish <https://github.com/USF-HII/snptk/issues/11> (Finish NCBI dbSNP GRCh37 VCF has multiple entries)
   - We have multiple NC entries but running script to determine if its only for X and Y (may be PAR, Pseudo-Autosomal Region)
-- [ ] Write bin/test-app for update-snpid-and-position
-- [ ] (KC) Merge update-snpid-and-position and snpid-from-coord-update into new command update-from-map
+- [X] Write bin/test-app for update-snpid-and-position
+- [X] (KC) Merge update-snpid-and-position and snpid-from-coord-update into new command update-from-map
   - Add option to provide plink command (`--plink-path`)
   - Add functionality to print command before running (e.g. "run> plink --bfile foo....")
   - Add `--dry-run` to not execute command
