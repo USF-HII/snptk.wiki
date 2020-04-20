@@ -43,7 +43,7 @@ Updates rs ID, chromosome, and position of a PLINK [BIM](https://www.cog-genomic
                              bim
 
     positional arguments:
-       bim
+        bim
 
     optional arguments:
         -h, --help                           show this help message and exit
@@ -92,8 +92,8 @@ This will output your final plink files:
                              input_prefix output_prefix
 
      positional arguments:
-        input_prefix
-        output_prefix
+         input_prefix
+         output_prefix
 
      optional arguments:
          -h, --help         show this help message and exit
