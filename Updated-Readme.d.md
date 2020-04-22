@@ -139,7 +139,7 @@ Although snptk-parse-dbsnp-vcf uses bcftools to extract snp information, the out
 
 Usage of snptk-map-grch37-chromosomes.py:
 
-       python3 snptk-map-grch37-chromosomes.py --grch37_dbsnp grch37.gz --grch38_dbsnp grch38.gz <outfile>
+       python3 snptk-map-grch37-chromosomes.py --grch37_dbsnp grch37.gz --grch38_dbsnp grch38.gz --outfile <outfile>
 
 This will produce 2 files:
 
