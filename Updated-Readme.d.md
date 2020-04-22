@@ -103,7 +103,7 @@ This will output your final plink files:
 
 This will output: 
 
-     ????
+     <output_prefix>.{bim,bed,fam} 
 
 ## Preprocessing of NCBI SNP data
 
