@@ -129,8 +129,7 @@ Usage of snptk-parse-json to process rsmerge data:
 
 ### Processing GRCh37 dbsnp VCF data
 
-GRCh37 is a little different than GRCh38 as NCBI does not provide json formatted files. Instead a GRCh37 VCF file is provided and located at https://ftp.ncbi.nih.gov/snp/archive/b153/VCF/GCF_000001405.25.gz. To process this file, we have provided a script inside of bin called snptk-parse-dbsnp-vcf which requires bcftools http://samtools.github.io/bcftools/
-to use. 
+GRCh37 is a little different than GRCh38 as NCBI does not provide json formatted files. Instead a GRCh37 VCF file is provided and located at https://ftp.ncbi.nih.gov/snp/archive/b153/VCF/GCF_000001405.25.gz. To process this file, we have provided a script inside of bin called snptk-parse-dbsnp-vcf which requires [bcftools](http://samtools.github.io/bcftools/) and [plink](http://zzz.bwh.harvard.edu/plink/) to use. 
 
 Usage of snptk-parse-dbsnp-vcf:
 
@@ -147,7 +146,7 @@ This will produce 2 files:
      <outfile>.gz 
      <outfile>_multi_entries.gz 
 
-`<outfile>_multi_entries.gz` contains snps that have multi entries inside of the VCF file. These snps have 2 or more valid chromosome and positions listed inside of the VCF and this file can be used in module `snptk map-using-rs-id --include-file`
+`<outfile>_multi_entries.gz` contains snps that have multi entries inside of the VCF file. These snps have 2 or more valid chromosome and positions listed inside of the VCF and this file can be passed in as an argument in feature `snptk map-using-rs-id --include-file`
 
 ## Concurrency
 
