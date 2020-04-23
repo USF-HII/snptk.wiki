@@ -86,6 +86,7 @@ This will output your final plink files:
       {output_prefix}/test_no_dups_final.{bim,fam,bed}
 
 ### update-from-map 
+Feature that takes outputs from `map-using-rs-id` or `map-using-coord` and runs PLINK update commands. The order of plink updates is as follows: remove deleted, update variant IDs, update coordinates, update chromosome 
 
      usage: snptk update-from-map [-h] [--dry-run] [--plink PLINK] --map-dir
                              MAP_DIR
@@ -100,7 +101,7 @@ This will output your final plink files:
          --dry-run, -n
          --plink PLINK
          --map-dir MAP_DIR
-
+     
 This will output: 
 
      <output_prefix>.{bim,bed,fam} 
