@@ -10,22 +10,23 @@ Helps analyze,translate SNP entries from NCBI dbSNP and others.
 
 Updates the SNP ID column in a Plink [BIM](https://www.cog-genomics.org/plink2/formats#bim) formatted file using chromosome and position.
 
-     usage: snptk map-using-coord [-h] [--bim-offset BIM_OFFSET] [-d DBSNP] [--keep-multi-snp-mappings]
-                  [--keep-unmapped-rsids] [--skip-rs-ids] [-o OUTPUT_PREFIX]
-                  bim
+```
+usage: snptk map-using-coord [-h] [--bim-offset BIM_OFFSET] -d DBSNP [--keep-multi-snp-mappings]
+                             [--keep-unmapped-rsids] [--skip-rs-ids] input_bim output_map_dir
 
-     positional arguments:
-         bim
+positional arguments:
+    input_bim
+    output_map_dir
 
-     optional arguments:
-         -h, --help                           show this help message and exit
-         --bim-offset BIM_OFFSET              used to indicate that bim file coordniates is off by 1
-         -d DBSNP, --dbsnp DBSNP              path of NCBI Dbsnp i.e tmp/data/grch38p7/dbsnp.d/ 
-         --keep-multi-snp-mappings            used to keep snps that have multi-snp-mappings i.e chr6 at position 123 maps to rs123 and rs456
-         --keep-unmapped-rsids                used to keep rs #'s that begin with "rs" but do not map by chromosome and position
-         --skip-rs-ids                        used to not update any snps that begin with "rs" 
-         -o OUTPUT_PREFIX, --output-prefix    output directory 
-    
+optional arguments:
+     -h, --help                           show this help message and exit
+     --bim-offset BIM_OFFSET              used to indicate that bim file coordniates is off by 1
+     -d DBSNP, --dbsnp DBSNP              path of NCBI Dbsnp i.e tmp/data/grch38p7/dbsnp.d/ 
+     --keep-multi-snp-mappings            used to keep snps that have multi-snp-mappings i.e chr6 at position 123 maps to rs123 and rs456
+     --keep-unmapped-rsids                used to keep rs #'s that begin with "rs" but do not map by chromosome and position
+     --skip-rs-ids                        used to not update any snps that begin with "rs" 
+```
+
 This will generate 2 plink edit maps 
 
 - `<output_prefix>/deleted_snps.txt`
@@ -37,22 +38,22 @@ These files are then used by plink against the original `bim` using `snptk updat
 
 Updates rs ID, chromosome, and position of a PLINK [BIM](https://www.cog-genomics.org/plink2/formats#bim) formatted file using rs ID.
 
-    usage: snptk map-using-rs-id [-h] [-d DBSNP] [-r RS_MERGE]
-                             [--bim-offset BIM_OFFSET]
-                             [--include-file INCLUDE_FILE] [-o OUTPUT_PREFIX]
-                             bim
+```
+usage: snptk map-using-rs-id [-h] [-d DBSNP] [-r RS_MERGE] [--bim-offset BIM_OFFSET]
+                             [--include-file INCLUDE_FILE] input_bim output_map_dir
 
-    positional arguments:
-        bim
+positional arguments:
+    input_bim
+    output_map_dir
 
-    optional arguments:
-        -h, --help                           show this help message and exit
-        -d DBSNP, --dbsnp DBSNP              path of NCBI Dbsnp i.e tmp/data/grch38p7/dbsnp.d/ 
-        -r RS_MERGE, --rs-merge RS_MERGE     path to rsmerge file i.e tmp/data/rsmerge.d/
-        --bim-offset BIM_OFFSET              used to indicate that bim file coordniates is off by 1 
-        --include-file INCLUDE_FILE          ??? used to not delete snps that are not found in dbsnp but have variable chromosome and position mappings 
+optional arguments:
+    -h, --help                           show this help message and exit
+    -d DBSNP, --dbsnp DBSNP              path of NCBI Dbsnp i.e tmp/data/grch38p7/dbsnp.d/ 
+    -r RS_MERGE, --rs-merge RS_MERGE     path to rsmerge file i.e tmp/data/rsmerge.d/
+    --bim-offset BIM_OFFSET              used to indicate that bim file coordniates is off by 1 
+    --include-file INCLUDE_FILE          ??? used to not delete snps that are not found in dbsnp but have variable chromosome and position mappings 
          i.e tmp/data/dbsnp_GRCh37_multi_entries.gz (how to produce file is shown below https://github.com/USF-HII/snptk#preprocessing-of-ncbi-snp-data)
-        -o OUTPUT_PREFIX, --output-prefix    output_directory 
+```
 
 This will generate 4  plink edit files as:
 - `<output_prefix>/deleted_snps.txt`
