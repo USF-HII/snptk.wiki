@@ -89,9 +89,8 @@ This will output your final plink files:
 ### update-from-map 
 Feature that takes outputs from `map-using-rs-id` or `map-using-coord` and runs PLINK update commands. The order of plink updates is as follows: remove deleted, update variant IDs, update coordinates, update chromosome 
 
-     usage: snptk update-from-map [-h] [--dry-run] [--plink PLINK] --map-dir
-                             MAP_DIR
-                             input_prefix output_prefix
+     usage: snptk update-from-map [-h] [--dry-run] [--plink PLINK] --map-dir MAP_DIR
+                                  input_prefix output_prefix
 
      positional arguments:
          input_prefix
