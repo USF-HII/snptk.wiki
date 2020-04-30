@@ -76,6 +76,14 @@ rs_obj
     - `is_ptlp` - True if this placement is the preferred top level placement (PTLP) under the alignment data set which generated this RefSnp cluster
     - `placement_annot` -  Annotation about this sequence
       - `is_aln_opposite_orientation` - True if this sequence is aligned reverse to the PTLP sequence. Thus, the PTLP sequence's is_aln_opposite_orientation attribute is always false.
+      - `is_mismatch` - True if this sequence's residues are different than the PTLP sequence at this locus. Thus, the PTLP sequence's is_mismatch attribute is always false.
+      - `seq_id_traits_by_assembly` - The relationships between this sequence and the genomic assemblies in which it participates (if any)
+        - `assembly_name` - The name of the assembly these traits reference
+        - `assembly_accession` - The Genomic Collections accession for this assembly. For more information, see, for example, <http://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.38/>
+        - `is_top_level` - True if the sequence is top-level (the most highly assembled sequences in a genome assembly
+        - `is_alt` - True if this placement's sequence is an alternative loci (a sequence that provides an alternate representation of a locus found in a largely haploid assembly)
+        - `is_patch` - True if this placement's sequence is a patch sequence (a contig sequence that is released outside of the full assembly release cycle. These sequences are meant to add information to the assembly without disrupting the stable coordinate system)
+        - `is_chromosome` - True if this placement's sequence is a chromosome sequence (a relatively complete pseudo-molecule assembled from smaller sequences (components) that represent a biological chromosome)
 
 
 
