@@ -97,56 +97,34 @@ rs_obj
 
 ## Breakdown of B153 via Variant Services RefSNP JSON
 
-Chr21
-
-```
-idx     name    ptlp    opp     mism    mol     alt     chrom   patch   top     count   rsids
-1       38.p12  True    False   False   genomic False   True    False   True    8797442 530,559,684
-2       37.p13  False   False   False   genomic False   True    False   True    8313623 530,559,684
-3       37.p13  False   False   False   genomic False   False   True    True    180003  1141,1532,8103
-4       38.p12  False   False   False   genomic True    False   False   True    205720  1532,2968,8971
-5       37.p13  False   True    False   genomic False   True    False   True    174414  9996,68785,79668
-6       37.p13  False   False   False   genomic False   False   False   True    56529   23441,74288,116022
-7       37.p13  False   False   True    genomic False   True    False   True    1154    28530,59429,116344
-8       37.p13  False   False   True    genomic False   False   False   True    44      167235,298502,370033
-9       38.p12  False   False   True    genomic True    False   False   True    662     169375,171478,181705
-10      37.p13  False   True    True    genomic False   True    False   True    319     212134,467885,2310476
-11      37.p13  False   False   True    genomic False   False   True    True    296     728069,743334,762358
-12      37.p13  True    False   False   genomic False   True    False   True    80      199640448,200116174,200451993
-13      37.p13  False   True    True    genomic False   False   False   True    14      386829392,386829393,1192069693
-14      37.p13  False   True    False   genomic False   False   False   True    25      1168446592,1184855733,1213484612
-```
-
-
 Chr22
 
 ```
-idx     name    ptlp    opp     mism    mol     alt     chrom   patch   top     count   rsids
-1       38.p12  True    False   False   genomic False   True    False   True    9139281 782,783,795
-2       37.p13  False   False   False   genomic False   True    False   True    8315064 782,783,800
-3       38.p12  False   False   False   genomic True    False   False   True    310452  1964,2719,3484
-4       37.p13  False   False   True    genomic False   True    False   True    5241    7104,7117,11109
-5       37.p13  False   False   False   genomic False   False   True    True    206704  7245,10248,10794
-6       38.p12  False   False   True    genomic False   False   True    True    536     7245,713811,714002
-7       37.p13  False   True    False   genomic False   True    False   True    198592  10083,117222,131488
-8       38.p12  False   False   False   genomic False   False   True    True    72307   10451,16947,131198
-9       38.p12  False   False   True    genomic True    False   False   True    1033    16947,23669,28557
-10      37.p13  False   False   True    genomic False   False   True    True    1489    25274,78489,131515
-11      37.p13  False   True    False   genomic False   False   False   True    66116   79883,364621,369381
-12      37.p13  False   False   False   genomic False   False   False   True    120216  366279,366777,372180
-13      38.p12  False   True    False   genomic False   False   False   True    7792    408896,410993,3895592
-14      38.p12  False   False   False   genomic False   False   False   False   73063   504728,545765,656963
-15      37.p13  True    False   False   genomic False   True    False   True    751     695520,2818600,3047462
-16      37.p13  False   True    True    genomic False   True    False   True    809     738829,738830,915675
-17      38.p12  False   True    True    genomic False   False   False   True    27      1807482,2379834,5748858
-18      37.p13  False   True    True    genomic False   False   False   True    163     1818579,1962473,2007219
-19      37.p13  False   True    True    genomic False   False   True    True    217     1894501,1946101,1946102
-20      38.p12  False   True    True    genomic False   True    False   True    254     1894501,1946101,1946102
-21      37.p13  False   True    False   genomic False   False   True    True    2455    1946100,34109265,34453600
-22      38.p12  False   True    False   genomic False   True    False   True    2493    1946100,34109265,34453600
-23      38.p12  False   False   False   genomic False   True    False   True    7       375611631,782043702,782502812
+idx     count   name    ptlp    opp     mism    mol     alt     chrom   patch   top     rsids
+1       9139281 38.p12  True    False   False   genomic False   True    False   True    782,783,795
+2       8315064 37.p13  False   False   False   genomic False   True    False   True    782,783,800
+3       310452  38.p12  False   False   False   genomic True    False   False   True    1964,2719,3484
+4       206704  37.p13  False   False   False   genomic False   False   True    True    7245,10248,10794
+5       198592  37.p13  False   True    False   genomic False   True    False   True    10083,117222,131488
+6       120216  37.p13  False   False   False   genomic False   False   False   True    366279,366777,372180
+7       73063   38.p12  False   False   False   genomic False   False   False   False   504728,545765,656963
+8       72307   38.p12  False   False   False   genomic False   False   True    True    10451,16947,131198
+9       66116   37.p13  False   True    False   genomic False   False   False   True    79883,364621,369381
+10      7792    38.p12  False   True    False   genomic False   False   False   True    408896,410993,3895592
+11      5241    37.p13  False   False   True    genomic False   True    False   True    7104,7117,11109
+12      2493    38.p12  False   True    False   genomic False   True    False   True    1946100,34109265,34453600
+13      2455    37.p13  False   True    False   genomic False   False   True    True    1946100,34109265,34453600
+14      1489    37.p13  False   False   True    genomic False   False   True    True    25274,78489,131515
+15      1033    38.p12  False   False   True    genomic True    False   False   True    16947,23669,28557
+16      809     37.p13  False   True    True    genomic False   True    False   True    738829,738830,915675
+17      751     37.p13  True    False   False   genomic False   True    False   True    695520,2818600,3047462
+18      536     38.p12  False   False   True    genomic False   False   True    True    7245,713811,714002
+19      254     38.p12  False   True    True    genomic False   True    False   True    1894501,1946101,1946102
+20      217     37.p13  False   True    True    genomic False   False   True    True    1894501,1946101,1946102
+21      163     37.p13  False   True    True    genomic False   False   False   True    1818579,1962473,2007219
+22      27      38.p12  False   True    True    genomic False   False   False   True    1807482,2379834,5748858
+23      7       38.p12  False   False   False   genomic False   True    False   True    375611631,782043702,782502812
 ```
-
 
 
 ## Breakdown of Build 151 SNPChrPosOnRef
