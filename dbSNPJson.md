@@ -1,11 +1,11 @@
 # dbSNPJson
 
-
 ## Variation Services API
 
 RefSNP API
 - <https://api.ncbi.nlm.nih.gov/variation/v0/#/RefSNP/get_refsnp__rsid_>
 - Click to expand and select **Schema** under Responses Section to view API Documentation
+
 
 API Call Example
 ```
@@ -13,6 +13,13 @@ refsnp_id=268
 
 curl -s https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/${refsnp_id} -H "accept: application/json"
 ```
+
+## SPDI - NCBI Variation Notation for Variants with Known Breakpoints
+
+NCBI Variation Services use a new notation for variations described as Sequence Position Deletion Insertion or SPDI
+
+New SPDI Format Documentation: <https://www.ncbi.nlm.nih.gov/variation/notation/>
+
 
 ## RefSNP JSON
 
@@ -63,6 +70,14 @@ rs_obj
             - ...
       - ...
 ```
+
+- `placements_with_allele` - List of all placements, each containing a list of the alleles in the context of that reference region. Includes both nucleotide and protein placements. For all placements, the list of alleles is the same length and in the same order. They represent the alleles on the preferred top level placement (PTLP) in sorted order. So, on a given placement, the first allele is how the first allele on the PTLP appears upon mapping to the given placement. Similarly for the second allele, and so on.
+  - `placement_with_allele` - For nucleotide placements, each allele in this placement is stored as a SPDI. Each SPDI contains a reference sequence identifier. For the set of alleles in SPDI syntax, they must all have the same reference sequence identifier, that matches the `seq_id` attribute. For protein placements, the allele is either in SPDI syntax, or gives a general description of a frameshift.
+    - `is_ptlp` - True if this placement is the preferred top level placement (PTLP) under the alignment data set which generated this RefSnp cluster
+    - `placement_annot` -  Annotation about this sequence
+      - `is_aln_opposite_orientation` - True if this sequence is aligned reverse to the PTLP sequence. Thus, the PTLP sequence's is_aln_opposite_orientation attribute is always false.
+
+
 
 ## Breakdown of B153 via Variant Services RefSNP JSON
 
