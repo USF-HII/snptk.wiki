@@ -97,6 +97,8 @@ rs_obj
 
 ## Breakdown of B153 via Variant Services RefSNP JSON
 
+Better format to view here: https://gist.github.com/countdigi/4a467709da85caa51d54fe10c64dd4c9
+
 Chr22
 
 ```
